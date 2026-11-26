@@ -1,60 +1,36 @@
-#import "content/all.typ": *
+#import "lib/theme.typ": apply-theme
+#import "lib/components.typ": profile-header
 
-#set page(paper: "a4", margin: (x: 1.2cm, y: 1cm))
-#set text(font: "New Computer Modern", size: 9pt)
-#set par(leading: 0.42em)
-#set list(indent: 0.9em, body-indent: 0.3em, spacing: 1.5pt, tight: true)
+#import "src/profile.typ": me
 
-#show heading: it => {
-  v(6pt, weak: true)
-  text(size: 10.5pt, weight: "bold")[#smallcaps[#it.body]]
-  v(-4pt)
-  line(length: 100%, stroke: 0.6pt)
-  v(3pt)
-}
+#import "src/edu/msc-warwick.typ": warwick
+#import "src/edu/ug-hkust.typ": hkust
 
-#let fmt-date(d) = if d == none { "Present" } else { d.display("[month repr:short] [year]") }
-#let dates(a, b) = fmt-date(a) + " - " + fmt-date(b)
-#let row(l, r) = grid(
-  columns: (1fr, auto),
-  column-gutter: 8pt,
-  align(left)[#l], align(right)[#r],
-)
-#let bullets(bs) = pad(top: 1pt, bottom: 2pt)[#list(..bs.map(b => [#b]))]
+#import "src/exp/stellerus-2025.typ": stellerus-2025
+#import "src/exp/castle-2024.typ": castle
+#import "src/exp/stellerus-2023.typ": stellerus-2023
+#import "src/exp/hci-2022.typ": hci
 
-#align(center)[
-  #text(size: 18pt, weight: "bold")[#smallcaps[#me.name]] \
-  #text(size: 8.5pt)[
-    #me.phone | #link("mailto:" + me.email)[#me.email] | #link(me.linkedin)[LinkedIn] | #link(me.github)[GitHub]
-  ]
-]
+#import "src/proj/invariants.typ": invariants
+#import "src/proj/snip.typ": snip
 
-= Education
-#for e in education [
-  #row[*#e.institution*][#e.location]
-  #row[_#e.qualification #if e.result != "" [ (#e.result)]_][_#dates(e.start, e.end)_]
-  #v(2pt)
-]
+#import "src/skills/languages.typ": languages
+#import "src/skills/frameworks.typ": frameworks
+#import "src/skills/databases.typ": databases
+#import "src/skills/tools.typ": tools
 
-= Experience
-#for x in experience [
-  #row[*#x.company*][#x.location]
-  #row[_{#x.position}_][_{#dates(x.start, x.end)}_]
-  #bullets(x.bullets)
-]
+#import "src/proj/hackeurope.typ": hackeurope
+#import "src/proj/ichack.typ": ichack
+#import "src/proj/global-merit.typ": global-merit
+#import "src/proj/cathay.typ": cathay
+#import "src/proj/acm-iui.typ": acm-iui
 
-= Projects
-#for p in projects [
-  #row[*#p.title* _(#p.subtitle.join(", "))_][#if p.url != "" [#link(p.url)[GitHub]]]
-  #bullets(p.bullets)
-]
+#let education = (warwick, hkust)
+#let experience = (stellerus-2025, castle, stellerus-2023, hci)
+#let projects = (invariants, snip)
+#let skills = (languages, frameworks, databases, tools)
+#let awards = (hackeurope, ichack, global-merit, cathay, acm-iui)
 
-= Skills
-#for s in skills [
-  *#s.category:* #s.items.join(", ") \
-]
+#show: apply-theme
 
-= Awards
-#for a in awards [
-  #row[*#a.title*][#if a.subtitle != "" [_#a.subtitle _]#a.url.display("[month repr:short] [year]")]
-]
+#profile-header(me)
