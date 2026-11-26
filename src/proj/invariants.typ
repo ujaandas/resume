@@ -1,6 +1,6 @@
-#import "../../schemas/project.typ": project-long
+#import "../../schemas/project.typ": project-detailed
 
-#let invariants = project-long(
+#let invariants = project-detailed(
   title: "MSc Dissertation - Invariants",
   subtitle: (
     "C++",

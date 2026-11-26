@@ -1,6 +1,6 @@
-#import "../../schemas/project.typ": project-long
+#import "../../schemas/project.typ": project-detailed
 
-#let snip = project-long(
+#let snip = project-detailed(
   title: "Snip",
   subtitle: (
     "C++",
