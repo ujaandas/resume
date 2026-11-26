@@ -1,9 +1,4 @@
-/*
- * Schema for a grouped skills entry.
- *
- * Represents a collection of skills organised by category,
- * with associated items and relevant tags.
- */
+// Schema for category of skills
 #let skill-group(
   category: str,
   items: array,

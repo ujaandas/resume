@@ -1,10 +1,4 @@
-/*
- * Schema for a work experience entry.
- *
- * Represents a professional role, including the employer, position,
- * employment period (with an optional end date), key responsibilities
- * or achievements, and associated tags.
- */
+// Schema for experience. End date optional.
 #let experience(
   company: str,
   position: str,

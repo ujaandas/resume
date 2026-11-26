@@ -1,9 +1,4 @@
-/*
- * Schema for a personal profile.
- *
- * Represents an individual's contact details and professional links,
- * including their name, phone number, email address, LinkedIn, and GitHub.
- */
+// Schema for header/profile at top
 #let profile(
   name: str,
   phone: str,

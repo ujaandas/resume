@@ -1,9 +1,4 @@
-/*
- * Schema for an education entry.
- *
- * Represents an educational qualification, including the institution,
- * qualification details, attendance period, result, and associated tags.
- */
+// Schema for education
 #let education(
   institution: str,
   qualification: str,
