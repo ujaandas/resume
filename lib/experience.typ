@@ -1,3 +1,5 @@
+#import "components.typ": date-ran-str, section-grid-hdr
+
 // Constructor for experience dictionary. End date optional.
 #let mk-experience(
   company: str,
@@ -22,4 +24,15 @@
     bullets: bullets,
     tags: tags,
   )
+}
+
+// Experience blob
+#let mk-experience-part(experience) = {
+  section-grid-hdr(
+    experience.company,
+    experience.location,
+    experience.position,
+    date-ran-str(experience.start, experience.end),
+  )
+  list(..experience.bullets)
 }

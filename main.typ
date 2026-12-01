@@ -32,6 +32,7 @@
 // #let awards = (hackeurope, ichack, global-merit, cathay, acm-iui)
 
 #import "lib/education.typ": mk-education-part
+#import "lib/experience.typ": mk-experience-part
 
 #show: apply-theme
 
@@ -40,21 +41,7 @@
 #mk-education-part(warwick)
 #mk-education-part(hkust)
 
-#section-grid-hdr(
-  "HCI Initiative, HKUST",
-  "Jun. 2022 - Aug. 2022",
-  "Research Assistant",
-  "Hong Kong SAR",
-)
-
-#section-3p-hdr(
-  "MSc Dissertation - Invariants",
-  "C++, Google Test Suite, CMake, Python",
-  link("https://github.com/example/invariants", "Github"),
-)
-
-#section-3p-inline(
-  [HackEurope'26 Scholar, Paris],
-  [Selected for full scholarship by #strong[SIG], #strong[Anthropic], and #strong[Warwick]],
-  [Mar. 2026],
-)
+#mk-experience-part(stellerus-2025)
+#mk-experience-part(castle)
+#mk-experience-part(stellerus-2023)
+#mk-experience-part(hci)
