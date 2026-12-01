@@ -1,5 +1,5 @@
 #import "lib/theme.typ": apply-theme
-#import "lib/components.typ": profile-header, section-grid-hdr
+#import "lib/components.typ": profile-header, section-3p-hdr, section-3p-inline, section-grid-hdr
 
 #import "src/profile.typ": me
 
@@ -40,4 +40,10 @@
   "Jun. 2022 - Aug. 2022",
   "Research Assistant",
   "Hong Kong SAR",
+)
+
+#section-3p-hdr(
+  "MSc Dissertation - Invariants",
+  "C++, Google Test Suite, CMake, Python",
+  link("https://github.com/example/invariants", "Github"),
 )
