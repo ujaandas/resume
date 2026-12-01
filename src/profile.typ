@@ -1,6 +1,6 @@
-#import "../lib/profile.typ": profile
+#import "../lib/profile.typ": mkProfile
 
-#let me = profile(
+#let me = mkProfile(
   name: "Ujaan Das",
   phone: link("tel:+44-74350-84812", "+44-74350-84812"),
   email: link("mailto:ujaandas03@gmail.com", "ujaandas03@gmail.com"),

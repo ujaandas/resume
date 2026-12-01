@@ -1,6 +1,6 @@
-#import "../../lib/project.typ": project-brief
+#import "../../lib/project.typ": mkProjectBrief
 
-#let acm-iui = project-brief(
+#let acm-iui = mkProjectBrief(
   title: "Published Researcher, ACM IUI'24",
   subtitle: "Paper on human-AI interaction",
   url: datetime(day: 1, month: 9, year: 2023),

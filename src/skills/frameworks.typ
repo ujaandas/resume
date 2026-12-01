@@ -1,6 +1,6 @@
-#import "../../lib/skill-group.typ": skill-group
+#import "../../lib/skill-group.typ": mkSkillGroup
 
-#let frameworks = skill-group(
+#let frameworks = mkSkillGroup(
   category: "Frameworks & Libraries",
   items: (
     "Google Test Suite",

@@ -1,6 +1,6 @@
-#import "../../lib/project.typ": project-brief
+#import "../../lib/project.typ": mkProjectBrief
 
-#let global-merit = project-brief(
+#let global-merit = mkProjectBrief(
   title: "Global Merit Scholar",
   subtitle: "Competitive scholarship for study abroad at Northwestern University, USA",
   url: datetime(day: 1, month: 1, year: 2024),

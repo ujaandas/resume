@@ -1,6 +1,6 @@
-#import "../../lib/skill-group.typ": skill-group
+#import "../../lib/skill-group.typ": mkSkillGroup
 
-#let languages = skill-group(
+#let languages = mkSkillGroup(
   category: "Languages",
   items: (
     "C++",

@@ -1,6 +1,6 @@
-#import "../../lib/experience.typ": experience
+#import "../../lib/experience.typ": mkExperience
 
-#let stellerus-2025 = experience(
+#let stellerus-2025 = mkExperience(
   company: "Stellerus Technology",
   position: "Software Engineering Intern (Part Time)",
   location: "Hong Kong SAR",

@@ -1,6 +1,6 @@
-#import "../../lib/experience.typ": experience
+#import "../../lib/experience.typ": mkExperience
 
-#let hci = experience(
+#let hci = mkExperience(
   company: "HCI Initiative, HKUST",
   position: "Research Assistant",
   location: "Hong Kong SAR",

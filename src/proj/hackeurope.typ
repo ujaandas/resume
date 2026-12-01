@@ -1,6 +1,6 @@
-#import "../../lib/project.typ": project-brief
+#import "../../lib/project.typ": mkProjectBrief
 
-#let hackeurope = project-brief(
+#let hackeurope = mkProjectBrief(
   title: "HackEurope'26 Scholar, Paris",
   subtitle: "Selected for full scholarship by SIG, Anthropic, and Warwick",
   url: datetime(day: 1, month: 3, year: 2026),

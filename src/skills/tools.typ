@@ -1,6 +1,6 @@
-#import "../../lib/skill-group.typ": skill-group
+#import "../../lib/skill-group.typ": mkSkillGroup
 
-#let tools = skill-group(
+#let tools = mkSkillGroup(
   category: "Tools & Cloud",
   items: (
     "Docker",
