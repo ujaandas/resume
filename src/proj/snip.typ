@@ -1,6 +1,6 @@
-#import "../../lib/project.typ": mkProjectDetailed
+#import "../../lib/project.typ": mk-project-detailed
 
-#let snip = mkProjectDetailed(
+#let snip = mk-project-detailed(
   title: "Snip",
   subtitle: (
     "C++",

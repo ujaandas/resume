@@ -1,5 +1,5 @@
 // Constructor for education dictionary
-#let mkEducation(
+#let mk-education(
   institution: str,
   qualification: str,
   location: str,
@@ -18,4 +18,10 @@
 )
 
 // Education blob
-#let education(education) = {}
+#let education(education) = {
+  section-grid-hdr(
+    education.institution,
+    education.location,
+    education.qualification,
+  )
+}

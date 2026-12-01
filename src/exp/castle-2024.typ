@@ -1,6 +1,6 @@
-#import "../../lib/experience.typ": mkExperience
+#import "../../lib/experience.typ": mk-experience
 
-#let castle = mkExperience(
+#let castle = mk-experience(
   company: "CASTLE Labs",
   position: "Research Assistant",
   location: "Hong Kong SAR",

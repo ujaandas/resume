@@ -1,6 +1,6 @@
-#import "../../lib/skill-group.typ": mkSkillGroup
+#import "../../lib/skill-group.typ": mk-skill-group
 
-#let databases = mkSkillGroup(
+#let databases = mk-skill-group(
   category: "Databases",
   items: (
     "MongoDB",

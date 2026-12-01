@@ -1,5 +1,5 @@
 // Constructor for experience dictionary. End date optional.
-#let mkExperience(
+#let mk-experience(
   company: str,
   position: str,
   location: str,

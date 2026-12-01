@@ -1,5 +1,5 @@
 // Constructor for header/profile at top
-#let mkProfile(
+#let mk-profile(
   name: str,
   phone: link,
   email: link,

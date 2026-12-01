@@ -1,6 +1,6 @@
-#import "../../lib/project.typ": mkProjectDetailed
+#import "../../lib/project.typ": mk-project-detailed
 
-#let invariants = mkProjectDetailed(
+#let invariants = mk-project-detailed(
   title: "MSc Dissertation - Invariants",
   subtitle: (
     "C++",

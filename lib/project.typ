@@ -1,5 +1,5 @@
 // Constructor for detailed project entry
-#let mkProjectDetailed(
+#let mk-project-detailed(
   title: str,
   subtitle: array,
   bullets: array,
@@ -14,7 +14,7 @@
 )
 
 // Constructor for brief project entry
-#let mkProjectBrief(
+#let mk-project-brief(
   title: str,
   subtitle: array,
   url: str,
