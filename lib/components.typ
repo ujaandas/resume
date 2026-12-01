@@ -35,7 +35,16 @@
 - m: Middle - italicized, usually for tech-stack
 - r: Right - normal, usually for GitHub link
 */
-#let section-3p-hdr(l, m, r) = {}
+#let section-3p-hdr(l, m, r) = {
+  grid(
+    columns: (1fr, auto),
+    align(left)[
+      #text(weight: "bold")[#l]
+      | #emph[#m]
+    ],
+    align(right)[#r],
+  )
+}
 
 /* 3-part "in-line" section
 - Dense, non-bullet-point, 1-line version of section-inline
