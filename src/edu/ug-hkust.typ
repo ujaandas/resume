@@ -1,6 +1,6 @@
-#import "../../lib/education.typ": education
+#import "../../lib/education.typ": mk-education
 
-#let hkust = education(
+#let hkust = mk-education(
   institution: "Hong Kong University of Science and Technology",
   qualification: "Bachelor of Engineering in Computer Engineering",
   location: "Hong Kong SAR",

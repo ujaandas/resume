@@ -1,6 +1,6 @@
-#import "../../lib/education.typ": education
+#import "../../lib/education.typ": mk-education
 
-#let warwick = education(
+#let warwick = mk-education(
   institution: "University of Warwick",
   qualification: "Master of Science in Computer Science",
   location: "Coventry, United Kingdom",
