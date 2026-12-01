@@ -1,4 +1,4 @@
-#import "../../schemas/project.typ": project-brief
+#import "../../lib/project.typ": project-brief
 
 #let global-merit = project-brief(
   title: "Global Merit Scholar",

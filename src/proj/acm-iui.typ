@@ -1,4 +1,4 @@
-#import "../../schemas/project.typ": project-brief
+#import "../../lib/project.typ": project-brief
 
 #let acm-iui = project-brief(
   title: "Published Researcher, ACM IUI'24",

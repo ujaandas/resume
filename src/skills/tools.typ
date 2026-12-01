@@ -1,4 +1,4 @@
-#import "../../schemas/skill-group.typ": skill-group
+#import "../../lib/skill-group.typ": skill-group
 
 #let tools = skill-group(
   category: "Tools & Cloud",

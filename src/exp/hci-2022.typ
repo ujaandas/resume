@@ -1,4 +1,4 @@
-#import "../../schemas/experience.typ": experience
+#import "../../lib/experience.typ": experience
 
 #let hci = experience(
   company: "HCI Initiative, HKUST",

@@ -1,4 +1,4 @@
-#import "../../schemas/project.typ": project-brief
+#import "../../lib/project.typ": project-brief
 
 #let hackeurope = project-brief(
   title: "HackEurope'26 Scholar, Paris",

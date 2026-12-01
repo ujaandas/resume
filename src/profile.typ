@@ -1,4 +1,4 @@
-#import "../schemas/profile.typ": profile
+#import "../lib/profile.typ": profile
 
 #let me = profile(
   name: "Ujaan Das",

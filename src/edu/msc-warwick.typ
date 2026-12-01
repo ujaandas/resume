@@ -1,4 +1,4 @@
-#import "../../schemas/education.typ": education
+#import "../../lib/education.typ": education
 
 #let warwick = education(
   institution: "University of Warwick",

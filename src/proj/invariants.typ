@@ -1,4 +1,4 @@
-#import "../../schemas/project.typ": project-detailed
+#import "../../lib/project.typ": project-detailed
 
 #let invariants = project-detailed(
   title: "MSc Dissertation - Invariants",
