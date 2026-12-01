@@ -3,13 +3,13 @@
   title: str,
   subtitle: array,
   bullets: array,
-  url: str,
+  details: str,
   tags: array,
 ) = (
   title: title,
   subtitle: subtitle,
   bullets: bullets,
-  url: url,
+  details: details,
   tags: tags,
 )
 
@@ -17,11 +17,11 @@
 #let mk-project-brief(
   title: str,
   subtitle: array,
-  url: str,
+  details: str,
   tags: array,
 ) = (
   title: title,
   subtitle: subtitle,
-  url: url,
+  details: details,
   tags: tags,
 )
