@@ -1,4 +1,4 @@
-#import "../../lib/project.typ": mk-award
+#import "../../lib/extracurriculars.typ": mk-award
 
 #let global-merit = mk-award(
   title: "Global Merit Scholar",

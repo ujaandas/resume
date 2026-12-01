@@ -1,4 +1,4 @@
-#import "../../lib/project.typ": mk-project-detailed
+#import "../../lib/extracurriculars.typ": mk-project-detailed
 
 #let invariants = mk-project-detailed(
   title: "MSc Dissertation - Invariants",

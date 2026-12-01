@@ -1,4 +1,4 @@
-#import "../../lib/project.typ": mk-award
+#import "../../lib/extracurriculars.typ": mk-award
 
 #let ichack = mk-award(
   title: "Track Runner Up, Imperial College London ICHack",
