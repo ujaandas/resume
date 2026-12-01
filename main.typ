@@ -1,5 +1,5 @@
 #import "lib/theme.typ": apply-theme
-#import "lib/components.typ": profile-header
+#import "lib/components.typ": profile-header, section-grid-hdr
 
 #import "src/profile.typ": me
 
@@ -34,3 +34,10 @@
 #show: apply-theme
 
 #profile-header(me)
+
+#section-grid-hdr(
+  "HCI Initiative, HKUST",
+  "Jun. 2022 - Aug. 2022",
+  "Research Assistant",
+  "Hong Kong SAR",
+)
