@@ -1,5 +1,5 @@
-// Schema for education
-#let education(
+// Constructor for education dictionary
+#let mkEducation(
   institution: str,
   qualification: str,
   location: str,
@@ -16,3 +16,6 @@
   result: result,
   tags: tags,
 )
+
+// Education blob
+#let education(education) = {}

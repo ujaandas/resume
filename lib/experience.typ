@@ -1,5 +1,5 @@
-// Schema for experience. End date optional.
-#let experience(
+// Constructor for experience dictionary. End date optional.
+#let mkExperience(
   company: str,
   position: str,
   location: str,

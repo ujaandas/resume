@@ -1,5 +1,5 @@
-// Schema for header/profile at top
-#let profile(
+// Constructor for header/profile at top
+#let mkProfile(
   name: str,
   phone: link,
   email: link,

@@ -1,5 +1,5 @@
 // Schema for category of skills
-#let skill-group(
+#let mkSkillGroup(
   category: str,
   items: array,
   tags: array,

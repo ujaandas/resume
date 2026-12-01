@@ -1,5 +1,5 @@
-// Schema for detailed project entry
-#let project-detailed(
+// Constructor for detailed project entry
+#let mkProjectDetailed(
   title: str,
   subtitle: array,
   bullets: array,
@@ -13,8 +13,8 @@
   tags: tags,
 )
 
-// Schema for brief project entry
-#let project-brief(
+// Constructor for brief project entry
+#let mkProjectBrief(
   title: str,
   subtitle: array,
   url: str,
