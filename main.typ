@@ -33,6 +33,7 @@
 
 #import "lib/education.typ": mk-education-part
 #import "lib/experience.typ": mk-experience-part
+#import "lib/extracurriculars.typ": mk-award-part, mk-project-part
 
 #show: apply-theme
 
@@ -45,3 +46,6 @@
 #mk-experience-part(castle)
 #mk-experience-part(stellerus-2023)
 #mk-experience-part(hci)
+
+#mk-project-part(invariants)
+#mk-project-part(snip)

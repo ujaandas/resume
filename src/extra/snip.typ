@@ -10,7 +10,7 @@
     "Nix",
   ),
   tags: ("backend", "cpp", "systems", "developer-tools"),
-  details: "",
+  url: link("https://github.com/ujaandas/snip", "Github"),
   bullets: (
     [Actively maintaining a modal text editor built from ground-up with asynchronous, event-driven architecture],
   ),

@@ -9,7 +9,7 @@
     "Python",
   ),
   tags: ("backend", "cpp", "compiler", "llm", "research"),
-  details: "https://github.com/ujaandas/invariants",
+  url: link("https://github.com/ujaandas/invariants", "Github"),
   bullets: (
     [Applying formal systems theory to LLMs for improved structured output generation via runtime constraints],
     [Architecting a C++ DSL and compiler with Python bindings for seamless integration into inference pipelines],
