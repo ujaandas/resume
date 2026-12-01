@@ -11,19 +11,19 @@
 #import "src/exp/stellerus-2023.typ": stellerus-2023
 #import "src/exp/hci-2022.typ": hci
 
-#import "src/proj/invariants.typ": invariants
-#import "src/proj/snip.typ": snip
+#import "src/extra/invariants.typ": invariants
+#import "src/extra/snip.typ": snip
 
 #import "src/skills/languages.typ": languages
 #import "src/skills/frameworks.typ": frameworks
 #import "src/skills/databases.typ": databases
 #import "src/skills/tools.typ": tools
 
-#import "src/proj/hackeurope.typ": hackeurope
-#import "src/proj/ichack.typ": ichack
-#import "src/proj/global-merit.typ": global-merit
-#import "src/proj/cathay.typ": cathay
-#import "src/proj/acm-iui.typ": acm-iui
+#import "src/extra/hackeurope.typ": hackeurope
+#import "src/extra/ichack.typ": ichack
+#import "src/extra/global-merit.typ": global-merit
+#import "src/extra/cathay.typ": cathay
+#import "src/extra/acm-iui.typ": acm-iui
 
 // #let education = (warwick, hkust)
 // #let experience = (stellerus-2025, castle, stellerus-2023, hci)
