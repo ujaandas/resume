@@ -52,4 +52,14 @@
 - m: Middle - italicized, usually for tech-stack
 - r: Right - normal, usually for GitHub link
 */
-#let section-3p-inline(l, m, r) = {}
+#let section-3p-inline(l, m, r) = {
+  grid(
+    columns: (1fr, auto),
+    column-gutter: 8pt,
+    align(left)[
+      #text(weight: "bold")[#l]
+      | #emph[#m]
+    ],
+    align(right)[#r],
+  )
+}
