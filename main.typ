@@ -47,3 +47,9 @@
   "C++, Google Test Suite, CMake, Python",
   link("https://github.com/example/invariants", "Github"),
 )
+
+#section-3p-inline(
+  [HackEurope'26 Scholar, Paris],
+  [Selected for full scholarship by #strong[SIG], #strong[Anthropic], and #strong[Warwick]],
+  [Mar. 2026],
+)
