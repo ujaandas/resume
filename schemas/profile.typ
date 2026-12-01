@@ -1,10 +1,10 @@
 // Schema for header/profile at top
 #let profile(
   name: str,
-  phone: str,
-  email: str,
-  linkedin: str,
-  github: str,
+  phone: link,
+  email: link,
+  linkedin: link,
+  github: link,
 ) = (
   name: name,
   phone: phone,
