@@ -1,6 +1,6 @@
-#import "../../lib/project.typ": mk-project-brief
+#import "../../lib/project.typ": mk-award
 
-#let hackeurope = mk-project-brief(
+#let hackeurope = mk-award(
   title: "HackEurope'26 Scholar, Paris",
   subtitle: "Selected for full scholarship by SIG, Anthropic, and Warwick",
   details: datetime(day: 1, month: 3, year: 2026),

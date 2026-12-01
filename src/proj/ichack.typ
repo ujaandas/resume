@@ -1,6 +1,6 @@
-#import "../../lib/project.typ": mk-project-brief
+#import "../../lib/project.typ": mk-award
 
-#let ichack = mk-project-brief(
+#let ichack = mk-award(
   title: "Track Runner Up, Imperial College London ICHack",
   subtitle: "Tackled HRT's Big Data challenge",
   details: datetime(day: 1, month: 2, year: 2026),
