@@ -22,7 +22,7 @@
   )
 
   // Show link underlines
-  show link: underline.with(offset: 3pt)
+  show link: underline.with(offset: 2.5pt)
 
   doc
 }
