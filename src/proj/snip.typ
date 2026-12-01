@@ -10,7 +10,7 @@
     "Nix",
   ),
   tags: ("backend", "cpp", "systems", "developer-tools"),
-  url: "",
+  details: "",
   bullets: (
     [Actively maintaining a modal text editor built from ground-up with asynchronous, event-driven architecture],
   ),
