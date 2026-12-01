@@ -25,15 +25,20 @@
 #import "src/proj/cathay.typ": cathay
 #import "src/proj/acm-iui.typ": acm-iui
 
-#let education = (warwick, hkust)
-#let experience = (stellerus-2025, castle, stellerus-2023, hci)
-#let projects = (invariants, snip)
-#let skills = (languages, frameworks, databases, tools)
-#let awards = (hackeurope, ichack, global-merit, cathay, acm-iui)
+// #let education = (warwick, hkust)
+// #let experience = (stellerus-2025, castle, stellerus-2023, hci)
+// #let projects = (invariants, snip)
+// #let skills = (languages, frameworks, databases, tools)
+// #let awards = (hackeurope, ichack, global-merit, cathay, acm-iui)
+
+#import "lib/education.typ": mk-education-part
 
 #show: apply-theme
 
 #profile-header(me)
+
+#mk-education-part(warwick)
+#mk-education-part(hkust)
 
 #section-grid-hdr(
   "HCI Initiative, HKUST",

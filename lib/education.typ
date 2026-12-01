@@ -1,3 +1,5 @@
+#import "components.typ": date-ran-str, section-grid-hdr
+
 // Constructor for education dictionary
 #let mk-education(
   institution: str,
@@ -18,10 +20,11 @@
 )
 
 // Education blob
-#let education(education) = {
+#let mk-education-part(education) = {
   section-grid-hdr(
     education.institution,
     education.location,
     education.qualification,
+    date-ran-str(education.start, education.end),
   )
 }
