@@ -49,3 +49,9 @@
 
 #mk-project-part(invariants)
 #mk-project-part(snip)
+
+#mk-award-part(hackeurope)
+#mk-award-part(ichack)
+#mk-award-part(global-merit)
+#mk-award-part(acm-iui)
+#mk-award-part(cathay)

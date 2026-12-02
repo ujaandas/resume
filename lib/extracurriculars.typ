@@ -1,4 +1,5 @@
-#import "components.typ": date-ran-str, section-3p-hdr, section-3p-inline
+#import "components.typ": section-3p-hdr, section-3p-inline
+#import "date.typ": date-str
 
 // Constructor for detailed project entry
 #let mk-project-detailed(
@@ -38,5 +39,5 @@
 }
 
 #let mk-award-part(award) = {
-  section-3p-inline(award.title, award.subtitle, award.details)
+  section-3p-inline(award.title, award.subtitle, date-str(award.details))
 }

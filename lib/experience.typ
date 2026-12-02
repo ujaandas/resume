@@ -1,4 +1,5 @@
-#import "components.typ": date-ran-str, section-grid-hdr
+#import "components.typ": section-grid-hdr
+#import "date.typ": date-ran-str
 
 // Constructor for experience dictionary. End date optional.
 #let mk-experience(
