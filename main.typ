@@ -1,6 +1,10 @@
 #import "lib/theme.typ": apply-theme
 #import "lib/components.typ": profile-header, section-3p-hdr, section-3p-inline, section-grid-hdr, section-title
 
+#import "lib/education.typ": mk-education-part
+#import "lib/experience.typ": mk-experience-part
+#import "lib/extracurriculars.typ": mk-award-part, mk-project-part
+
 #import "src/profile.typ": me
 
 #import "src/edu/msc-warwick.typ": warwick
@@ -24,16 +28,6 @@
 #import "src/extra/global-merit.typ": global-merit
 #import "src/extra/cathay.typ": cathay
 #import "src/extra/acm-iui.typ": acm-iui
-
-// #let education = (warwick, hkust)
-// #let experience = (stellerus-2025, castle, stellerus-2023, hci)
-// #let projects = (invariants, snip)
-// #let skills = (languages, frameworks, databases, tools)
-// #let awards = (hackeurope, ichack, global-merit, cathay, acm-iui)
-
-#import "lib/education.typ": mk-education-part
-#import "lib/experience.typ": mk-experience-part
-#import "lib/extracurriculars.typ": mk-award-part, mk-project-part
 
 #show: apply-theme
 
