@@ -1,8 +1,8 @@
-#import "../../lib/extracurriculars.typ": mk-project-detailed
+#import "../../lib/extracurriculars.typ": mk-project
 
-#let invariants = mk-project-detailed(
+#let invariants = mk-project(
   title: "MSc Dissertation - Invariants",
-  subtitle: (
+  tools: (
     "C++",
     "Google Test Suite",
     "CMake",

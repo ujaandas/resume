@@ -1,8 +1,8 @@
-#import "../../lib/extracurriculars.typ": mk-project-detailed
+#import "../../lib/extracurriculars.typ": mk-project
 
-#let snip = mk-project-detailed(
+#let snip = mk-project(
   title: "Snip",
-  subtitle: (
+  tools: (
     "C++",
     "Termios",
     "Google Test Suite",

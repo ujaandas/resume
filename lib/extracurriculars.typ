@@ -2,15 +2,15 @@
 #import "date.typ": date-str
 
 // Constructor for detailed project entry
-#let mk-project-detailed(
+#let mk-project(
   title: str,
-  subtitle: array,
+  tools: array,
   bullets: array,
   url: link,
   tags: array,
 ) = (
   title: title,
-  subtitle: subtitle,
+  subtitle: tools,
   bullets: bullets,
   url: url,
   tags: tags,
@@ -20,12 +20,12 @@
 #let mk-award(
   title: str,
   subtitle: array,
-  details: str,
+  date: datetime,
   tags: array,
 ) = (
   title: title,
   subtitle: subtitle,
-  details: details,
+  date: date,
   tags: tags,
 )
 
@@ -39,5 +39,5 @@
 }
 
 #let mk-award-part(award) = {
-  section-3p-inline(award.title, award.subtitle, date-str(award.details))
+  section-3p-inline(award.title, award.subtitle, date-str(award.date))
 }
