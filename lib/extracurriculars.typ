@@ -10,7 +10,7 @@
   tags: array,
 ) = (
   title: title,
-  subtitle: tools,
+  tools: tools,
   bullets: bullets,
   url: url,
   tags: tags,
@@ -29,10 +29,19 @@
   tags: tags,
 )
 
+// Format an array of strings into a single comma-separated string
+#let stringify-arr(arr) = {
+  if type(arr) == array {
+    arr.join(", ")
+  } else {
+    arr
+  }
+}
+
 #let mk-project-part(project) = {
   section-3p-inline(
     project.title,
-    project.subtitle,
+    stringify-arr(project.tools),
     project.url,
   )
   list(..project.bullets)
