@@ -21,6 +21,18 @@
     justify: true,
   )
 
+  // Set list indentation globally
+  set list(
+    indent: 12pt,
+    body-indent: 6pt,
+  )
+
+  // Pull lists slightly closer to preceding headers
+  show list: it => {
+    v(-4pt)
+    it
+  }
+
   // Show link underlines
   show link: underline.with(offset: 2.5pt)
 

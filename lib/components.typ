@@ -24,7 +24,7 @@
 #let section-grid-hdr(tl, tr, bl, br) = {
   grid(
     columns: (1fr, auto),
-    row-gutter: 4pt,
+    row-gutter: 5pt,
     align(left)[#text(weight: "bold")[#tl]], align(right)[#tr],
     align(left)[#emph[#bl]], align(right)[#emph[#br]],
   )
