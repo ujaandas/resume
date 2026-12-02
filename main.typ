@@ -1,5 +1,5 @@
 #import "lib/theme.typ": apply-theme
-#import "lib/components.typ": profile-header, section-3p-hdr, section-3p-inline, section-grid-hdr
+#import "lib/components.typ": profile-header, section-3p-hdr, section-3p-inline, section-grid-hdr, section-title
 
 #import "src/profile.typ": me
 
@@ -39,17 +39,21 @@
 
 #profile-header(me)
 
+#section-title("Education")
 #mk-education-part(warwick)
 #mk-education-part(hkust)
 
+#section-title("Experience")
 #mk-experience-part(stellerus-2025)
 #mk-experience-part(castle)
 #mk-experience-part(stellerus-2023)
 #mk-experience-part(hci)
 
+#section-title("Projecs")
 #mk-project-part(invariants)
 #mk-project-part(snip)
 
+#section-title("Awards")
 #mk-award-part(hackeurope)
 #mk-award-part(ichack)
 #mk-award-part(global-merit)

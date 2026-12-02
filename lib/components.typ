@@ -63,3 +63,14 @@
     align(right)[#r],
   )
 }
+
+/* Section title header
+- title: Section heading text, rendered in small caps with a full-width bottom rule
+*/
+#let section-title(title) = {
+  block(width: 100%, above: 10pt, below: 6pt)[
+    #text(size: 11pt)[#smallcaps[#title]]
+    #v(-8pt)
+    #line(length: 100%, stroke: 0.5pt)
+  ]
+}
