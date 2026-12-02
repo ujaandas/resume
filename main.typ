@@ -4,6 +4,7 @@
 #import "lib/education.typ": mk-education-part
 #import "lib/experience.typ": mk-experience-part
 #import "lib/extracurriculars.typ": mk-award-part, mk-project-part
+#import "lib/skills.typ": mk-skills-part
 
 #import "src/profile.typ": me
 
@@ -46,6 +47,14 @@
 #section-title("Projecs")
 #mk-project-part(invariants)
 #mk-project-part(snip)
+
+#section-title("Skills")
+#mk-skills-part(
+  languages,
+  frameworks,
+  databases,
+  tools,
+)
 
 #section-title("Awards")
 #mk-award-part(hackeurope)

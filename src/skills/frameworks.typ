@@ -1,4 +1,4 @@
-#import "../../lib/skill-group.typ": mk-skill-group
+#import "../../lib/skills.typ": mk-skill-group
 
 #let frameworks = mk-skill-group(
   category: "Frameworks & Libraries",
