@@ -13,6 +13,7 @@
 #import "src/edu/msc-warwick.typ": warwick
 #import "src/edu/ug-hkust.typ": hkust
 
+#import "src/exp/onyx.typ": onyx
 #import "src/exp/stellerus-2025.typ": stellerus-2025
 #import "src/exp/castle-2024.typ": castle
 #import "src/exp/stellerus-2023.typ": stellerus-2023
@@ -25,6 +26,7 @@
 #import "src/skills/frameworks.typ": frameworks
 #import "src/skills/databases.typ": databases
 #import "src/skills/tools.typ": tools
+#import "src/skills/systems.typ": systems
 
 #import "src/extra/hackeurope.typ": hackeurope
 #import "src/extra/ichack.typ": ichack
@@ -42,10 +44,11 @@
 ]
 
 #section("Experience")[
+  #mk-experience-part(onyx)
   #mk-experience-part(stellerus-2025)
   #mk-experience-part(castle)
   #mk-experience-part(stellerus-2023)
-  #mk-experience-part(hci)
+  // #mk-experience-part(hci)
 ]
 
 #section("Projects")[
@@ -59,6 +62,7 @@
     frameworks,
     databases,
     tools,
+    systems,
   )
 ]
 
