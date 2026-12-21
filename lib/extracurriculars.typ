@@ -1,47 +1,56 @@
-#import "components.typ": section-3p-hdr, section-3p-inline
+#import "components.typ": section-3p-inline
 #import "date.typ": date-str
+#import "validate.typ": validate
 
 // Constructor for detailed project entry
 #let mk-project(
-  title: str,
-  tools: array,
-  bullets: array,
-  url: link,
-  tags: array,
-) = (
-  title: title,
-  tools: tools,
-  bullets: bullets,
-  url: url,
-  tags: tags,
+  title: none,
+  tools: none,
+  bullets: none,
+  url: none,
+  tags: none,
+) = validate(
+  (
+    title: title,
+    tools: tools,
+    bullets: bullets,
+    url: url,
+    tags: tags,
+  ),
+  required: (
+    title: str,
+    tools: array,
+    bullets: array,
+    url: content,
+    tags: array,
+  ),
 )
 
 // Constructor for brief award entry
 #let mk-award(
-  title: str,
-  subtitle: array,
-  date: datetime,
-  tags: array,
-) = (
-  title: title,
-  subtitle: subtitle,
-  date: date,
-  tags: tags,
+  title: none,
+  subtitle: none,
+  date: none,
+  tags: none,
+) = validate(
+  (
+    title: title,
+    subtitle: subtitle,
+    date: date,
+    tags: tags,
+  ),
+  required: (
+    title: str,
+    subtitle: str,
+    date: datetime,
+    tags: array,
+  ),
 )
-
-// Format an array of strings into a single comma-separated string
-#let stringify-arr(arr) = {
-  if type(arr) == array {
-    arr.join(", ")
-  } else {
-    arr
-  }
-}
 
 #let mk-project-part(project) = {
   section-3p-inline(
     project.title,
-    stringify-arr(project.tools),
+    project.tools.join(", "),
     project.url,
   )
   list(..project.bullets)
