@@ -1,5 +1,5 @@
 /* Simple profile header
-- profile: Dictionary containing name, phone, email, linkedin, and github fields (refer to profile schema in `schemas/`)
+- profile: Dictionary containing name, phone, email, linkedin, and github fields (see `mk-profile` in `lib/profile.typ`)
 */
 #let profile-header(profile) = {
   align(center)[
@@ -30,27 +30,11 @@
   )
 }
 
-/* 3-part section header
-- l: Left - bold, usually for project name
+/* 3-part section line
+- Dense, single-line header for projects and awards
+- l: Left - bold, usually for project/award name
 - m: Middle - italicized, usually for tech-stack
-- r: Right - normal, usually for GitHub link
-*/
-#let section-3p-hdr(l, m, r) = {
-  grid(
-    columns: (1fr, auto),
-    align(left)[
-      #text(weight: "bold")[#l]
-      | #emph[#m]
-    ],
-    align(right)[#r],
-  )
-}
-
-/* 3-part "in-line" section
-- Dense, non-bullet-point, 1-line version of section-inline
-- l: Left - bold, usually for project name
-- m: Middle - italicized, usually for tech-stack
-- r: Right - normal, usually for GitHub link
+- r: Right - normal, usually for GitHub link/date
 */
 #let section-3p-inline(l, m, r) = {
   grid(
