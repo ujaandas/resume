@@ -1,12 +1,21 @@
+#import "validate.typ": validate
+
 // Schema for category of skills
 #let mk-skill-group(
-  category: str,
-  items: array,
-  tags: array,
-) = (
-  category: category,
-  items: items,
-  tags: tags,
+  category: none,
+  items: none,
+  tags: none,
+) = validate(
+  (
+    category: category,
+    items: items,
+    tags: tags,
+  ),
+  required: (
+    category: str,
+    items: array,
+    tags: array,
+  ),
 )
 
 // Render a single skill group line: "**Category:** item1, item2, ..."
