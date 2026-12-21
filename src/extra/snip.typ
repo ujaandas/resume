@@ -4,7 +4,7 @@
   title: "Snip",
   tools: (
     "C++",
-    "Termios",
+    "QT",
     "Google Test Suite",
     "CMake",
     "Nix",
@@ -12,6 +12,6 @@
   tags: ("backend", "cpp", "systems", "developer-tools"),
   url: link("https://github.com/ujaandas/snip", "GitHub"),
   bullets: (
-    [Actively maintaining a modal text editor built from the ground up with asynchronous, event-driven architecture],
+    [A modal text editor built from the ground up in C++ with asynchronous, event-driven architecture],
   ),
 )
