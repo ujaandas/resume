@@ -1,6 +1,6 @@
-#let apply-theme(doc) = {
+#let apply-theme(doc, author) = {
   // Set metadata
-  set document(author: "Ujaan Das", title: "Ujaan Das")
+  set document(author: author, title: author)
 
   // Set page size settings
   set page(
