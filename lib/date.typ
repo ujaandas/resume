@@ -2,14 +2,17 @@
 #let fmt = "[month repr:short] [year]"
 
 /*
- * Translate a pair of date objects into a concatenated, normalized string
+ * Translate a pair of date objects into a concatenated, normalized string.
+ * A `none` end date renders as "Present".
  */
-#let date-ran-str(d1, d2) = {
-  let d1-fmt = d1.display(fmt)
-  let d2-fmt = d2.display(fmt)
-  d1-fmt + "-" + d2-fmt
+#let date-ran-str(start, end) = {
+  let start-str = start.display(fmt)
+  if end == none {
+    start-str + " – Present"
+  } else {
+    start-str + " – " + end.display(fmt)
+  }
 }
-
 
 /*
  * Translate a date object into a MMM YYYY string
