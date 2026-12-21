@@ -4,13 +4,12 @@
   category: "Tools & Cloud",
   items: (
     "Docker",
+    "Kubernetes",
     "Nix",
     "Azure",
-    "AWS",
     "GitHub Actions",
-    "NGINX",
     "Make",
     "Git",
   ),
-  tags: ("backend", "fullstack", "devops"),
+  tags: ("backend", "devops", "ml"),
 )

@@ -3,14 +3,13 @@
 #let languages = mk-skill-group(
   category: "Languages",
   items: (
-    "C++",
     "Python",
+    "C++",
     "Go",
     "C",
-    "Java",
+    "SQL",
     "TypeScript",
     "HTML/CSS",
-    "SQL",
   ),
-  tags: ("backend", "fullstack"),
+  tags: ("backend", "ml", "fullstack"),
 )

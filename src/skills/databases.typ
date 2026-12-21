@@ -1,13 +1,14 @@
 #import "../../lib/skills.typ": mk-skill-group
 
 #let databases = mk-skill-group(
-  category: "Databases",
+  category: "Databases & Messaging",
   items: (
-    "MongoDB",
     "PostgreSQL",
+    "NATS/Kafka",
+    "MongoDB",
     "MySQL",
-    "SQLite",
     "Redis",
+    "SQLite",
   ),
   tags: ("backend",),
 )

@@ -3,14 +3,13 @@
 #let frameworks = mk-skill-group(
   category: "Frameworks & Libraries",
   items: (
-    "Google Test Suite",
-    "CMake",
-    "JUnit",
-    "Maven",
+    "PyTorch",
     "FastAPI",
-    "Next.js",
     "React.js",
-    "Node.js",
+    "PyTest",
+    "GoogleTest",
+    "Doctest",
+    "CMake",
   ),
-  tags: ("backend", "fullstack"),
+  tags: ("backend", "ml", "fullstack"),
 )

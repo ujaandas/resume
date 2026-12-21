@@ -26,7 +26,7 @@
 #import "src/skills/frameworks.typ": frameworks
 #import "src/skills/databases.typ": databases
 #import "src/skills/tools.typ": tools
-#import "src/skills/systems.typ": systems
+#import "src/skills/concepts.typ": concepts
 
 #import "src/extra/hackeurope.typ": hackeurope
 #import "src/extra/ichack.typ": ichack
@@ -62,7 +62,7 @@
     frameworks,
     databases,
     tools,
-    systems,
+    concepts,
   )
 ]
 
