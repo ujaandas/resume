@@ -1,21 +1,17 @@
 #import "components.typ": section-grid-hdr
 #import "date.typ": date-ran-str
+#import "validate.typ": validate
 
 // Constructor for experience dictionary. End date optional.
 #let mk-experience(
-  company: str,
-  position: str,
-  location: str,
-  start: datetime,
-  bullets: array,
+  company: none,
+  position: none,
+  location: none,
+  start: none,
+  bullets: none,
   end: none,
-  tags: array,
-) = {
-  assert(
-    end == none or type(end) == datetime,
-    message: "Experience end must be a datetime or none",
-  )
-
+  tags: none,
+) = validate(
   (
     company: company,
     position: position,
@@ -24,8 +20,17 @@
     end: end,
     bullets: bullets,
     tags: tags,
-  )
-}
+  ),
+  required: (
+    company: str,
+    position: str,
+    location: str,
+    start: datetime,
+    bullets: array,
+    tags: array,
+  ),
+  optional: (end: datetime),
+)
 
 // Experience blob
 #let mk-experience-part(experience) = {
