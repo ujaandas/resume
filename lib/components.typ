@@ -48,13 +48,15 @@
   )
 }
 
-/* Section title header
+/* Section with heading and indented body
 - title: Section heading text, rendered in small caps with a full-width bottom rule
+- body: Section content, indented slightly from the left margin
 */
-#let section-title(title) = {
+#let section(title, body) = {
   block(width: 100%, above: 10pt, below: 6pt)[
     #text(size: 11pt)[#smallcaps[#title]]
     #v(-8pt)
     #line(length: 100%, stroke: 0.5pt)
   ]
+  pad(left: 8pt, body)
 }

@@ -23,13 +23,11 @@
   [#text(weight: "bold")[#skill-grp.category:] #skill-grp.items.join(", ")]
 }
 
-// Render multiple skill groups stacked cleanly with slight left indent
+// Render multiple skill groups stacked cleanly
 #let mk-skills-part(..skill-grps) = {
-  pad(left: 8pt)[
-    #stack(
-      dir: ttb,
-      spacing: 4pt,
-      ..skill-grps.pos().map(mk-skill-grp-part),
-    )
-  ]
+  stack(
+    dir: ttb,
+    spacing: 4pt,
+    ..skill-grps.pos().map(mk-skill-grp-part),
+  )
 }

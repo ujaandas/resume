@@ -1,6 +1,6 @@
 #import "lib/theme.typ": apply-theme
 #import "lib/components.typ": (
-  profile-header, section-3p-inline, section-grid-hdr, section-title,
+  profile-header, section, section-3p-inline, section-grid-hdr,
 )
 
 #import "lib/education.typ": mk-education-part
@@ -36,31 +36,36 @@
 
 #profile-header(me)
 
-#section-title("Education")
-#mk-education-part(warwick)
-#mk-education-part(hkust)
+#section("Education")[
+  #mk-education-part(warwick)
+  #mk-education-part(hkust)
+]
 
-#section-title("Experience")
-#mk-experience-part(stellerus-2025)
-#mk-experience-part(castle)
-#mk-experience-part(stellerus-2023)
-#mk-experience-part(hci)
+#section("Experience")[
+  #mk-experience-part(stellerus-2025)
+  #mk-experience-part(castle)
+  #mk-experience-part(stellerus-2023)
+  #mk-experience-part(hci)
+]
 
-#section-title("Projects")
-#mk-project-part(invariants)
-#mk-project-part(snip)
+#section("Projects")[
+  #mk-project-part(invariants)
+  #mk-project-part(snip)
+]
 
-#section-title("Skills")
-#mk-skills-part(
-  languages,
-  frameworks,
-  databases,
-  tools,
-)
+#section("Skills")[
+  #mk-skills-part(
+    languages,
+    frameworks,
+    databases,
+    tools,
+  )
+]
 
-#section-title("Awards")
-#mk-award-part(hackeurope)
-#mk-award-part(ichack)
-#mk-award-part(global-merit)
-#mk-award-part(acm-iui)
-#mk-award-part(cathay)
+#section("Awards")[
+  #mk-award-part(hackeurope)
+  #mk-award-part(ichack)
+  #mk-award-part(global-merit)
+  #mk-award-part(acm-iui)
+  #mk-award-part(cathay)
+]
