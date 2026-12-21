@@ -1,3 +1,10 @@
+// Base vertical gap between entries, bullet points, and skill groups.
+// Matches Typst's default list item spacing at the body text size.
+#let entry-gap = 0.65em
+
+// Gap between separate entries within a section, slightly looser than inner gaps.
+#let block-gap = entry-gap + 0.3em
+
 #let apply-theme(doc, author) = {
   // Set metadata
   set document(author: author, title: author)
@@ -19,19 +26,15 @@
   // Set paragraph/body settings
   set par(
     justify: true,
+    spacing: block-gap,
   )
 
-  // Set list indentation globally
+  // Set list indentation and spacing globally
   set list(
     indent: 12pt,
     body-indent: 6pt,
+    spacing: entry-gap,
   )
-
-  // Pull lists slightly closer to preceding headers
-  show list: it => {
-    v(-4pt)
-    it
-  }
 
   // Show link underlines
   show link: underline.with(offset: 2.5pt)

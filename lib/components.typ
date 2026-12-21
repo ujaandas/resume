@@ -1,10 +1,12 @@
+#import "theme.typ": entry-gap
+
 /* Simple profile header
 - profile: Dictionary containing name, phone, email, linkedin, and github fields (see `mk-profile` in `lib/profile.typ`)
 */
 #let profile-header(profile) = {
   align(center)[
     #text(size: 20pt, weight: "bold")[#profile.name]
-    #v(-12pt)
+    #v(-3pt)
 
     #text(size: 9pt)[
       #profile.phone
@@ -24,7 +26,7 @@
 #let section-grid-hdr(tl, tr, bl, br) = {
   grid(
     columns: (1fr, auto),
-    row-gutter: 5pt,
+    row-gutter: entry-gap,
     align(left)[#text(weight: "bold")[#tl]], align(right)[#tr],
     align(left)[#emph[#bl]], align(right)[#emph[#br]],
   )
@@ -53,10 +55,12 @@
 - body: Section content, indented slightly from the left margin
 */
 #let section(title, body) = {
-  block(width: 100%, above: 10pt, below: 6pt)[
-    #text(size: 11pt)[#smallcaps[#title]]
-    #v(-8pt)
-    #line(length: 100%, stroke: 0.5pt)
+  block(width: 100%, above: 10pt, below: entry-gap)[
+    #stack(
+      spacing: 4pt,
+      text(size: 11pt)[#smallcaps[#title]],
+      line(length: 100%, stroke: 0.5pt),
+    )
   ]
   pad(left: 8pt, body)
 }

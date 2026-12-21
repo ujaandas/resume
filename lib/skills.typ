@@ -1,3 +1,4 @@
+#import "theme.typ": entry-gap
 #import "validate.typ": validate
 
 // Schema for category of skills
@@ -27,7 +28,7 @@
 #let mk-skills-part(..skill-grps) = {
   stack(
     dir: ttb,
-    spacing: 4pt,
+    spacing: entry-gap,
     ..skill-grps.pos().map(mk-skill-grp-part),
   )
 }

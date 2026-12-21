@@ -1,5 +1,6 @@
 #import "components.typ": section-3p-inline
 #import "date.typ": date-str
+#import "theme.typ": entry-gap
 #import "validate.typ": validate
 
 // Constructor for detailed project entry
@@ -48,12 +49,15 @@
 )
 
 #let mk-project-part(project) = {
-  section-3p-inline(
-    project.title,
-    project.tools.join(", "),
-    project.url,
+  stack(
+    spacing: entry-gap,
+    section-3p-inline(
+      project.title,
+      project.tools.join(", "),
+      project.url,
+    ),
+    list(..project.bullets),
   )
-  list(..project.bullets)
 }
 
 #let mk-award-part(award) = {

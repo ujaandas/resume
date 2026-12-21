@@ -1,5 +1,6 @@
 #import "components.typ": section-grid-hdr
 #import "date.typ": date-ran-str
+#import "theme.typ": entry-gap
 #import "validate.typ": validate
 
 // Constructor for experience dictionary. End date optional.
@@ -34,11 +35,14 @@
 
 // Experience blob
 #let mk-experience-part(experience) = {
-  section-grid-hdr(
-    experience.company,
-    experience.location,
-    experience.position,
-    date-ran-str(experience.start, experience.end),
+  stack(
+    spacing: entry-gap,
+    section-grid-hdr(
+      experience.company,
+      experience.location,
+      experience.position,
+      date-ran-str(experience.start, experience.end),
+    ),
+    list(..experience.bullets),
   )
-  list(..experience.bullets)
 }
