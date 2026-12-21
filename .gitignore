@@ -3,3 +3,9 @@ result
 
 # Direnv
 .direnv
+
+# Logs
+*.log
+
+# Typst exports
+*.pdf
