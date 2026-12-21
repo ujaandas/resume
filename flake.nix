@@ -1,5 +1,6 @@
 {
   inputs = {
+    nixpkgs.url = "nixpkgs";
     utils.url = "github:numtide/flake-utils";
   };
   outputs =
