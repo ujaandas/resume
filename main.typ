@@ -1,5 +1,7 @@
 #import "lib/theme.typ": apply-theme
-#import "lib/components.typ": profile-header, section-3p-hdr, section-3p-inline, section-grid-hdr, section-title
+#import "lib/components.typ": (
+  profile-header, section-3p-inline, section-grid-hdr, section-title,
+)
 
 #import "lib/education.typ": mk-education-part
 #import "lib/experience.typ": mk-experience-part
@@ -30,7 +32,7 @@
 #import "src/extra/cathay.typ": cathay
 #import "src/extra/acm-iui.typ": acm-iui
 
-#show: apply-theme
+#show: doc => apply-theme(doc, me.name)
 
 #profile-header(me)
 
@@ -44,7 +46,7 @@
 #mk-experience-part(stellerus-2023)
 #mk-experience-part(hci)
 
-#section-title("Projecs")
+#section-title("Projects")
 #mk-project-part(invariants)
 #mk-project-part(snip)
 
