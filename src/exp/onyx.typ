@@ -3,7 +3,7 @@
 #let onyx = mk-experience(
   company: "Onyx Capital Group",
   position: "Machine Learning Engineer",
-  location: "London, UK",
+  location: "London, United Kingdom",
   start: datetime(day: 1, month: 9, year: 2026),
   tags: ("backend", "ml", "nlp", "cpp", "distributed-systems", "microservices"),
   bullets: (
